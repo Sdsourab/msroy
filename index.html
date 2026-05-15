@@ -586,7 +586,7 @@ async function init(){
   while(typeof Astronomy==='undefined'&&tries<60){await new Promise(r=>setTimeout(r,100));tries++}
   if(typeof Astronomy==='undefined'){ldr.querySelector('.lt').textContent='Failed to load astronomy library';return}
   try{const r=await fetch('data.json');data=await r.json()}
-  catch{data={locations:[],birthdayStar:{memory:'The Birthday Star ✦'},birthdayMessage:'Happy Birthday, my love ✦',finalQuote:'You are the brightest star in my sky.',audioBase64:''}}
+  catch{data={locations:[],birthdayStar:{memory:'The Birthday Star ✦'},birthdayMessage:'Happy Birthday,Ms.Roy✦',finalQuote:'You are the brightest star in my sky.',audioBase64:''}}
   buildStars();ldr.classList.add('out');
 }
 init();
